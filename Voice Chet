@@ -1,0 +1,20 @@
+voice-platform/
+├── website/
+│   ├── app/
+│   │   ├── page.tsx
+│   │   ├── about/
+│   │   ├── features/
+│   │   ├── contact/
+│   │   ├── privacy-policy/
+│   │   ├── terms/
+│   │   ├── refund-policy/
+│   │   ├── community-guidelines/
+│   │   ├── support/
+│   │   └── faq/
+│   ├── components/
+│   ├── public/
+│   ├── package.json
+│   └── ...
+├── admin/
+├── backend/
+└── flutter_app/
